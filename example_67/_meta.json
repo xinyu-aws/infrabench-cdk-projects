@@ -1,0 +1,6 @@
+{
+  "task_id": "21daeaec-5f71-4aff-893d-84e245c6893d",
+  "entry_point": "langfuse-v3+ecs_task_langfuse_web",
+  "prompt": "Create an ECSTaskLangfuseWebStack class that defines an ECS task for the Langfuse web application. Your implementation should:\n\n1. Create a Fargate task definition with:\n   - Family name \"langfuse-web\"\n   - 2 vCPU (2048 total units) and 4GB memory\n   - Appropriate IAM task role with permissions for Secrets Manager, S3, ECR, and CloudWatch Logs\n\n2. Configure a container named \"langfuse_web\" that:\n   - Uses the langfuse-web image from the provided ECR repositories\n   - Exposes port 3000 using TCP protocol\n   - Sets up CloudWatch logging with stream prefix \"langfuse-web\" and one week retention\n\n3. Set up environment variables that connect to:\n   - PostgreSQL database using connection string from secrets\n   - Redis using the cluster endpoint\n   - Clickhouse using provided URLs and credentials\n   - S3 buckets for event and media uploads\n   - NextAuth URL pointing to the load balancer\n   Use the same namings and order as in worker environment\n\nMake sure to handle all the connection strings and environment variables properly, including those from the context.\n",
+  "cdk_version": "2.177.0"
+}

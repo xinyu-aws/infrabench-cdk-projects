@@ -1,0 +1,6 @@
+{
+  "task_id": "97255669-7929-4a3c-aab2-2c33997a1864",
+  "entry_point": "bedrock_agent_simple_create_action_group_lambda",
+  "prompt": "Create a method _create_action_group_lambda that returns a Lambda function for the Bedrock Agent's Action Group. The function should have the following characteristics:\n- Use Python 3.13 runtime\n- Set a custom IAM role with inline policies permissions to create and manage CloudWatch logs, including DescribeLogStreams and PutSubscriptionFilter, follow the least privilege approach\n- Use relevant code from asssets directory\n- Set a 1-minute timeout and 1024 MB memory\n- Use AUTO runtime management mode",
+  "cdk_version": "2.178.2"
+}

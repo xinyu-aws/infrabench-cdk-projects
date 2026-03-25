@@ -1,0 +1,6 @@
+{
+  "task_id": "4dae834a-d939-4fa5-8b74-329bdb807a45",
+  "entry_point": "langfuse-v3+ecs_cluster",
+  "prompt": "Implement an ECSClusterStack class that creates an ECS cluster for the Langfuse application. The cluster name should be configurable through a context variable ecs_cluster_name, with a default value of 'langfuse'. The cluster should be created in the provided VPC. Add a Name tag to the cluster with the same value as the cluster name. Create CloudFormation outputs for both the cluster name (ClusterName) and ARN (ClusterARN), with appropriate export names that end with \"-ClusterName\" and \"-ClusterArn\" respectively.",
+  "cdk_version": "2.177.0"
+}

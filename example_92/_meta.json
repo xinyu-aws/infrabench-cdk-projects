@@ -1,0 +1,6 @@
+{
+  "task_id": "3192a172-f9be-4ce3-a2fa-7970830f30dd",
+  "entry_point": "ssh-into-emr-cluster+vpc_configuration",
+  "prompt": "Design a VPC infrastructure for our EMR cluster using AWS CDK. Your implementation should:\n\n1. Create a VPC with:\n   - CIDR block of 10.0.0.0/16\n   - Name \"emr_cdk_vpc\"\n   - A retention policy that keeps the VPC after stack deletion\n\n2. Configure networking with:\n   - Two subnet configurations:\n     * A public subnet configuration named \"public_subnet_configuration\" with CIDR mask /24 and public IP mapping enabled\n     * A private subnet configuration named \"private_subnet_configuration\" with CIDR mask /24 and egress capability\n   - A single NAT gateway for cost efficiency\n\n3. Add an S3 gateway endpoint to the VPC to allow private subnet resources to access S3 without going through the NAT gateway\n\nThe VPC will serve as the foundation for our EMR cluster deployment, providing secure network isolation while allowing necessary outbound access.\n",
+  "cdk_version": "2.115.0"
+}

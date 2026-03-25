@@ -1,0 +1,6 @@
+{
+  "task_id": "81e54c9c-4130-4d68-8d1b-94f9b309d1c7",
+  "entry_point": "athena-s3-glue+glue_crawler_setup",
+  "prompt": "Generate code to create a role named glue-crawler-role for a Glue crawler and set up the crawler named logs-crawler itself. The crawler should target S3 paths for 'products' and 'users' in the logs bucket. Use arns for managed policies for s3 full access and defaul glue service role in the role constructor",
+  "cdk_version": "2.115.0"
+}

@@ -1,0 +1,6 @@
+{
+  "task_id": "f3d5dfb2-fee0-4021-8e51-63ea41327435",
+  "entry_point": "graphql_API_stream_handler_function",
+  "prompt": "Create a Lambda function named 'StreamHandler' with Python 3.13 runtime, handler at 'stream_handler.index.lambda_handler', code from 'assets/lambda/functions', using the aws_lambda_powertools_layer and requests_auth_layer. Set the environment variable 'AGENT_SECRET_NAME' to the bedrock_agent_secrets.secret_name. Configure a 15-minute timeout, use the stream_handler_role, and enable active tracing.",
+  "cdk_version": "2.178.2"
+}

@@ -1,0 +1,6 @@
+{
+  "task_id": "15f5f5ed-853c-48db-9656-30546bc9ce65",
+  "entry_point": "agent_collab+agent_role_creation",
+  "prompt": "Add to the IAM role the following policies as separate policies\n- Can perform invoke model and creating inference profiles on any bedrock foundation models or inference profiles or application inference profiles\n- Can also get or list or delete the inference profiles as well as tag, untag or list tags on both inference profiles and application inference profiles.\n- Also, we want it to be able to get agent's aliases and invoke any agent\nNOTE: stick to explicit ARN patterns like arn:aws:bedrock:*:*:inference-profile/* rather than using * to ensure least privilege.",
+  "cdk_version": "2.184.1"
+}

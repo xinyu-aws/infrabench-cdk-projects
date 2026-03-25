@@ -1,0 +1,6 @@
+{
+  "task_id": "72daddc5-765c-446e-8f48-101642eecdf1",
+  "entry_point": "image-content-search+cognito_user_pool_configuration",
+  "prompt": "Create a Cognito authentication system for our image content search application using AWS CDK. Your implementation should:\n\n1. Create a User Pool with:\n   - Email as a required, mutable and auto-verified attribute\n   - Self-sign-up enabled based on the config\n   - Standard verification messages for email\n\n2. Set up a User Pool Client that:\n   - Enables the implicit OAuth flow\n   - Includes OAuth scopes based on the config\n   - Sets a callback URL to the API Gateway's web resource path\n   - Enables refresh token authentication\n   - Allows user pool client OAuth flows\n\n3. Create a Cognito domain for the User Pool:\n   - Use the domain prefix based on the config\n   - Associate it with the User Pool created above\n\nThe authentication system will secure our API endpoints and provide a hosted UI for user sign-up and sign-in\n",
+  "cdk_version": "2.0.0"
+}

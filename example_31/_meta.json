@@ -1,0 +1,6 @@
+{
+  "task_id": "9e23145e-aea5-4f65-bea2-285a9ac962b6",
+  "entry_point": "contract_compliance+analysis_lambda_construct",
+  "prompt": "Create a construct named PythonFunctionConstruct.\n\n\u2022\u00a0It extends aws_cdk.aws_lambda_python_alpha.PythonFunction and must accept every argument that the base class accepts.\n\u2022\u00a0Inside its constructor it shall\n\u00a0\u00a0\u00a01.\u00a0Create an IAM role whose trusted principal is lambda.amazonaws.com.\n\u00a0\u00a0\u00a02.\u00a0Pass that role to the base\u2011class constructor (so the function uses it).\n\u00a0\u00a0\u00a03.\u00a0Immediately after construction, attach one inline IAM\u00a0policy that allows exactly the actions\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0logs:CreateLogGroup, logs:CreateLogStream, logs:PutLogEvents\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0on the two ARNs\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0arn:aws:logs:<region>:<account>:log-group:/aws/lambda/<function\u2011name> and the same ARN with :* appended.\n\u2022\u00a0No other statements, resources or policies are allowed.\n\u2022\u00a0The construct itself must add nothing else (no dead\u2011letter config, no layers, aliases, versions, event\u2011invoke config, etc.).",
+  "cdk_version": "2.178.2"
+}

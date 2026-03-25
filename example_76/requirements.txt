@@ -1,0 +1,2 @@
+aws-cdk-lib==2.189.1
+aws-cdk.aws-neptune-alpha==2.189.1a0

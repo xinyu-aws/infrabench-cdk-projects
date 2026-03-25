@@ -1,0 +1,6 @@
+{
+  "task_id": "94b6e677-5e5f-40de-a5b0-1e37d55b21fd",
+  "entry_point": "langfuse-v3+redis_cluster",
+  "prompt": "Create a RedisClusterStack class that implements an ElastiCache Redis cluster for the Langfuse application. Your implementation should:\n\n1. Create two security groups:\n   - A client security group that applications will use to connect to Redis\n   - A server security group that the Redis cluster will use\n   - Both should be properly tagged with \"Name\" tags\n\n2. Configure security group rules to:\n   - Allow Redis client connections on port 6379\n   - Allow Redis servers to communicate with each other\n\n3. Create a subnet group in the private subnets of the provided VPC\n\n4. Deploy a Redis replication group with:\n   - valkey 7.2 engine\n   - Node type cache.t3.small\n   - Enable transit encryption\n   - Disable auto failover\n   - Tagged with Name=\"langfuse-cache\"\n\n5. Apply proper removal policy and dependencies between resources\n\n6. Export the PrimaryEndpoint and PrimaryPort as CloudFormation outputs\n\nMake the client security group available as a property of the stack so other stacks can use it to connect to Redis.\n",
+  "cdk_version": "2.177.0"
+}

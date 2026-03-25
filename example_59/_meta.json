@@ -1,0 +1,6 @@
+{
+  "task_id": "50377133-e106-48a9-90d3-d3b213cc59fa",
+  "entry_point": "langfuse-v3+alb_langfuse_web",
+  "prompt": "Generate an ALBLangfuseWebStack class that creates an Application Load Balancer for the Langfuse web application. The ALB should be internet-facing, have a security group allowing inbound traffic on ports 80 and 443, and add a listener for HTTP traffic. Include proper tagging and outputs for the load balancer URL called LoadBalancerDNS with export name containing LoadBalancerDNS.",
+  "cdk_version": "2.177.0"
+}

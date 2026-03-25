@@ -1,0 +1,6 @@
+{
+  "task_id": "a4c2ca3c-ce71-4605-8daa-63696a8f49fa",
+  "entry_point": "aurora_oss_kb_kb_datasource_creation",
+  "prompt": "Create a data source for the given bedrock knowledge base using the provided S3 bucket name (name the reference ExistingKnowledgeBaseBucket). The data source should be named 'internal-docs-source-bucket', configure data source with the bucket ARN and inclusion prefix from the source path. Set the data deletion policy to 'RETAIN'.",
+  "cdk_version": "2.178.2"
+}

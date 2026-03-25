@@ -1,0 +1,6 @@
+{
+  "task_id": "d8f8540e-93f9-4653-86d7-ba1314d68c4d",
+  "entry_point": "amazon_connect+s3_bucket_call_recordings",
+  "prompt": "Create an S3 bucket for call recordings and transcripts. Block public access, versioning, SSL and server access logs. The objects should expire after 2 years. Associate the bucket with the Amazon Connect instance. Use KMS.\n",
+  "cdk_version": "2.153.0"
+}

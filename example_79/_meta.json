@@ -1,0 +1,6 @@
+{
+  "task_id": "e1d65cd1-ae65-47ca-b210-785cde09d3f4",
+  "entry_point": "opensearch-simple-domain+opensearch_domain_config",
+  "prompt": "Create an AWS OpenSearch domain for our application using the CDK. We need a robust search solution with:\n\n1. OpenSearch version 2.3 to support our vector search needs\n\n2. A cluster with enough capacity to handle our workload:\n   - 3 dedicated master nodes (let's use t3.small.search for these)\n   - 3 data nodes (t3.medium.search should be sufficient)\n\n3. Storage using 10GB GP3 EBS volumes for each node\n\n4. Security is important for our data, so make sure to:\n   - Force all traffic to use HTTPS\n   - Enable encryption between nodes\n   - Turn on encryption for data at rest\n   - Set up fine-grained access control with our admin user\n   - Use the password secret\n\n5. For high availability, enable zone awareness across 3 AZs\n\n6. Apply the defined access policy\n\n",
+  "cdk_version": "2.59.0"
+}

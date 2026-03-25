@@ -1,0 +1,6 @@
+{
+  "task_id": "4c5f8798-e0e2-4d78-8abc-27753e2985cd",
+  "entry_point": "redshift_secretsmanager_create_cluster",
+  "prompt": "Create an AWS Redshift cluster in CDK using Python. First, create a Secrets Manager secret to store the master user password, excluding special characters '\"\\/@ and setting it to be destroyed on stack deletion. Then create a single-node Redshift cluster with a dc2.8xlarge node type. The cluster identifier and db should be named 'dev', use 'admin' as the master username, and use the generated secret as the password. The cluster should be placed in the existing subnet group, use the provided security group, and not be publicly accessible.",
+  "cdk_version": "2.178.2"
+}

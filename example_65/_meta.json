@@ -1,0 +1,6 @@
+{
+  "task_id": "cbdc3e42-de83-4d8d-a1c9-e690ff1a9787",
+  "entry_point": "langfuse-v3+ecs_fargate_service_langfuse_worker",
+  "prompt": "Create an ECSFargateServiceLangfuseWorkerStack class that deploys a Langfuse Worker service on AWS ECS Fargate with the following specifications:\n\n1. Create a security group for the Fargate service that:\n   - Is named with pattern \"*-langfuse-worker-sg\"\n   - Allows inbound traffic on all TCP ports from any IP (0.0.0.0/0)\n   - Allows all outbound traffic\n   - Is tagged with Name=\"langfuse-worker-sg\"\n\n2. Create a Fargate service with:\n   - Service name \"langfuse_worker\"\n   - Using info from context dynamically\n   - Minimum healthy percent of 50%\n   - Deployment in private subnets with egress\n   - Relevant security groups\n   - Tagged with Name=\"langfuse_worker\"\n\n3. Create and export the following outputs:\n   - FargateServiceName\n   - FargateServiceArn\n   - TaskDefinitionArn\n   - ClusterName",
+  "cdk_version": "2.177.0"
+}

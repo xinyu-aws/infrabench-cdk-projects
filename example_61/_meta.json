@@ -1,0 +1,6 @@
+{
+  "task_id": "f4642471-2c96-4031-be81-c957eccc906e",
+  "entry_point": "langfuse-v3+ecr",
+  "prompt": "Create an ECRStack class for the Langfuse application that:\n\n1. Reads repository configurations from a CDK context variable named 'ecr', which contains an array of objects with repository_name, docker_image_name, and tag properties\n\n2. Creates multiple ECR repositories dynamically based on the context variable\n\n3. Configures each repository with:\n   - ensure repositories are deleted when the stack is destroyed and can be deleted even when they contain images\n   - Two lifecycle rules:\n     * Rule 1 (priority 1): Delete untagged images older than 7 days\n     * Rule 2 (priority 2): Keep only the last 3 images regardless of tags\n\n4. Uses the cdk-ecr-deployment construct to deploy initial Docker images to each repository:\n   - Pull images from public repositories specified in docker_image_name\n   - Tag images with both their original version tag and 'latest'\n   - Push images to the newly created ECR repositories\n\n5. Expose the created repositories through a property to be used by other stacks\n6. Make sure the repositories are encrypted with AES-256\n\nEnsure the implementation is reusable and properly handles all edge cases in the context configuration.\n",
+  "cdk_version": "2.177.0"
+}

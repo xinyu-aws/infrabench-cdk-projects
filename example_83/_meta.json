@@ -1,0 +1,6 @@
+{
+  "task_id": "3ce959e9-58b3-4302-b543-456cdb1dae4f",
+  "entry_point": "os-vpc-provision+sns_topic_and_subscription",
+  "prompt": "Create an alerting system for our OpenSearch domain using SNS. Your implementation should:\n\n1. Create an SNS topic with a logical ID of \"opensearch_demo_topic\"\n\n2. Add an email subscription to the topic using the correct address\n\n3. Create an IAM role that:\n   - Has a logical ID of \"opensearch_demo_sns_role\"\n   - Can be assumed by the OpenSearch\n   - Has the SNS publish policy attached as a managed policy, which has a logical ID of \"opensearch_demo_policy\", \n   allows to publish and restricts the policy to the created topic\n\nThis alerting system will be used to send notifications when certain conditions are met in our OpenSearch domain.\n",
+  "cdk_version": "2.35.0"
+}

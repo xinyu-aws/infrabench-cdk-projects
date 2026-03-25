@@ -1,0 +1,6 @@
+{
+  "task_id": "b326ca62-9f1d-4115-b3bc-7bbf44c372c1",
+  "entry_point": "aurora_oss_kb_kb_sync_lambda_creation",
+  "prompt": "Create a Lambda function named 'SyncKB' to synchronize the Knowledge Base. The function should use Python 3.13 runtime, have a timeout of 300 seconds, and include the AWS Lambda Powertools layer. Use relevant code from assets and prepared role. Add S3 event notifications for both object creation and removal events, with a prefix filter for the source path. Create a separate role (id KBSyncLambdaRole) for that function with necessary permissions, follow the principal of least privilege.",
+  "cdk_version": "2.178.2"
+}

@@ -1,0 +1,6 @@
+{
+  "task_id": "7accafb1-3a42-42d7-b165-9a107dda1de5",
+  "entry_point": "emr+emr_service_roles",
+  "prompt": "Create IAM roles for an EMR cluster with appropriate service and job flow roles, including necessary managed policies and inline policies for script access.\n",
+  "cdk_version": "2.0.0"
+}

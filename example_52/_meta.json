@@ -1,0 +1,6 @@
+{
+  "task_id": "9f617bd6-3238-49a5-8f2e-7f6523123f1d",
+  "entry_point": "graphql_API_ask_agent_resolver",
+  "prompt": "Create a resolver for the 'askAgent' mutation using the ask_agent_datasource. The resolver should map the 'question' and 'sessionId' arguments from the GraphQL request to the Lambda function payload. The response should be directly mapped to the GraphQL response, with error handling.",
+  "cdk_version": "2.178.2"
+}

@@ -1,0 +1,6 @@
+{
+  "task_id": "55690d11-6109-4e47-8f95-c12a4adc459a",
+  "entry_point": "neptune+iam_policy",
+  "prompt": "Create an IAM policy for a Lambda function to access Neptune database. The policy should allow the Lambda function to connect to Neptune and perform read operations via queries. Use the Neptune cluster ARN that is constructed from the Stack's region, account, and the Neptune cluster identifier. Add the policy to the Lambda function's role.",
+  "cdk_version": "2.189.1"
+}

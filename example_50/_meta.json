@@ -1,0 +1,6 @@
+{
+  "task_id": "c2eb4d2c-e216-4931-bf59-43ef7feeab31",
+  "entry_point": "graphql_api_appsync_cognito_auth",
+  "prompt": "Generate a Cognito User Pool configuration for the ApiAuthConstruct class. The User Pool should have the following features: email auto-verification, DESTROY removal policy, required MFA with OTP (not SMS), a password policy requiring minimum 8 characters with lowercase, uppercase, digits, and symbols, email-only account recovery, and enforced advanced security mode.",
+  "cdk_version": "2.178.2"
+}

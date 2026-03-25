@@ -1,0 +1,6 @@
+{
+  "task_id": "1c8e601a-3595-4a12-bae2-4dc320c14e2b",
+  "entry_point": "emr+emr_cluster_creation",
+  "prompt": "Create an EMR cluster using AWS CDK. Configure the cluster with 3 m4.large SPOT core instances and 1 m4.large SPOT master instance. Use the VPC, job flow, and EMR service created earlier. Configure the cluster with Spark, EMR release 6.0.0, and set it to terminate after completion. Add configurations to use Python 3 for PySpark, enable Apache Arrow, and maximize resource allocation.",
+  "cdk_version": "2.0.0"
+}

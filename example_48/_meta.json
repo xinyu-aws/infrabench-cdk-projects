@@ -1,0 +1,6 @@
+{
+  "task_id": "110fe70f-40c5-46da-8675-89627c06cfb2",
+  "entry_point": "fargate_frontend_fargate_task_definition",
+  "prompt": "Create an ECS Fargate task definition for our application server with these requirements:\n- Set it up with 1 vCPU (1024 CPU units) and 2GB memory\n- Use the task role we created earlier with ECS permissions\n- Make sure it's configured for Fargate compatibility and uses awsvpc networking mode",
+  "cdk_version": "2.178.2"
+}

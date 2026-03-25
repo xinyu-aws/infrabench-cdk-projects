@@ -1,0 +1,6 @@
+{
+  "task_id": "6eb75f8a-0554-4f44-9fd1-685e536e1cc2",
+  "entry_point": "ec2_ami_create_instance",
+  "prompt": "In this AWS CDK stack, I need to create an EC2 instance that will serve as a web server. The instance should use Amazon Linux 2 as the AMI with standard edition, HVM virtualization, and general purpose storage. The instance should be of type t3.small and be placed in the public subnet of the existing VPC. The instance needs to use the previously defined IAM role and security group, and include user data that was loaded from a file.",
+  "cdk_version": "2.178.2"
+}

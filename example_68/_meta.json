@@ -1,0 +1,6 @@
+{
+  "task_id": "7e99d6cd-edbc-4d09-88e3-db95c11a8b46",
+  "entry_point": "langfuse-v3+ecs_task_langfuse_worker",
+  "prompt": "Create the ECS task definition for the Langfuse worker. Your implementation should:\n\n1. Create a Fargate task definition with:\n   - Family name \"langfuse-worker\"\n   - 2 vCPU (2048 total units) and 4GB memory\n   - Appropriate IAM task role with permissions for Secrets Manager, S3, ECR, and CloudWatch Logs\n\n2. Configure a container named \"worker\" that:\n   - Uses the image from the provided ECR repositories\n   - Exposes port 3030 using TCP protocol\n   - Sets up CloudWatch logging with stream prefix \"langfuse-worker\" and one week retention\n\n3. Set up environment variables that connect to:\n   - PostgreSQL database using connection string from secrets\n   - Redis using the cluster endpoint\n   - Clickhouse using provided URLs and credentials\n   - S3 buckets for event and media uploads\n   Use the same namings and order as in web environment\n\nMake sure to handle all the connection strings and environment variables properly, including those from the context.",
+  "cdk_version": "2.177.0"
+}

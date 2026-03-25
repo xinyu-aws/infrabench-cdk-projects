@@ -1,0 +1,6 @@
+{
+  "task_id": "457dfa29-46ca-4d08-b7f7-df038ae29048",
+  "entry_point": "sagemaker-multimodel-endpoint+sagemaker_iam_role_setup",
+  "prompt": "Create an IAM assumed by the SageMaker service principal and have the AmazonSageMakerFullAccess policy. Additionally, grant S3 permissions on all S3 resources for uploading, downloading, deleting and listing files.\n",
+  "cdk_version": "2.10.0"
+}

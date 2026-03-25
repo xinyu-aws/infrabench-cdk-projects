@@ -1,0 +1,6 @@
+{
+  "task_id": "6a3f9c0e-ba08-4647-93eb-cc925b2a53b9",
+  "entry_point": "ctcwl-oss+lambda_function_setup",
+  "prompt": "Generate CDK code to set up a Lambda function named bulk_ingest_handler with the following requirements:\n1. Create a Lambda function with Python 3.9 runtime\n2. Set memory size (1024), and timeout (300 seconds)\n3. Deploy the function in a VPC\n4. Load the code from a local directory\n5. Make sure to pass collection endpoint without https prefix and current aws region as region\n6. Grant the Lambda function full permissions in this order to:\n   - All OpenSearch Serverless operations on all resources\n   - All CloudWatch Logs operations on all resources\n7. Ensure proper naming and description of resources",
+  "cdk_version": "2.81.0"
+}

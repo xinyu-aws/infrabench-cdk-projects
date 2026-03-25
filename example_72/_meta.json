@@ -1,0 +1,6 @@
+{
+  "task_id": "8f22d6aa-f739-4d36-a48b-32dc4fdf028e",
+  "entry_point": "langfuse-v3+vpc_stack",
+  "prompt": "Create a VpcStack class that sets up networking infrastructure for the Langfuse application. Your implementation should:\n\n1. Create a VPC with:\n   - CIDR block of 10.0.0.0/16\n   - Support for 3 AZ\n   - Both public and private subnets (with CIDR mask of /20)\n   - NAT gateways in each AZ for outbound internet access from private subnets\n   - DNS support and DNS hostnames enabled\n   - add a Name tag\n   - access to s3 via gateway endpoint\n\n2. Include a feature to optionally use an existing default VPC instead of creating a new one:\n   - Check the environment variable 'USE_DEFAULT_VPC' (default to 'false')\n   - If true, look up the default VPC using the name from context variable 'vpc_name'\n\n3. Export the VPCID as a CloudFormation output with export name ending in \"-VPCID\"\n\n4. Make the VPC available as a property of the stack for use by other stacks\n\nThe VPC will serve as the foundation for all other Langfuse application components.",
+  "cdk_version": "2.177.0"
+}

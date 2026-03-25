@@ -1,0 +1,6 @@
+{
+  "task_id": "28017f1c-a02e-455b-9f27-65c97077d36d",
+  "entry_point": "ddb-zero-etl+opensearch_security_policies",
+  "prompt": "Create two security policies for our OpenSearch Serverless collection:\n\n1. A network security policy that:\n   - Allows public access specifically to the dashboard view of our collection\n   - References the collection in the resource path (e.g. like so: collection/<name of the collection>)\n   - allows from public\n   - nameed correctly\n\n2. An encryption security policy that:\n   - Configures AWS-owned keys for encrypting our collection data\n   - References the collection in the resource path similar to network security policy\n   - named correctly\n\nBoth policies should be created as CfnSecurityPolicy resources with appropriate construct IDs using the STACK_RESOURCE_NAMING_PREFIX. Make sure to properly serialize the policy documents to JSON strings with indentation for readability.\n",
+  "cdk_version": "2.127.0"
+}

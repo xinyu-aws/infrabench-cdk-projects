@@ -1,0 +1,6 @@
+{
+  "task_id": "71d98b41-4c4d-4809-86b9-038e697e262c",
+  "entry_point": "rekognition_video_processor+lambda_function_creation",
+  "prompt": "Create two Lambda functions with function names 'start-processing-rekognition-demo-lambda' and 'process-video-rekognition-demo-lambda'. Use Python 3.10, provide relevant environment variables and code sources.",
+  "cdk_version": "2.178.2"
+}

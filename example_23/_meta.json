@@ -1,0 +1,6 @@
+{
+  "task_id": "aa7618fb-65f8-4df5-84a2-9fd1c6128b4a",
+  "entry_point": "aurora_oss_kb_vpc_setup",
+  "prompt": "Generate a VPC setup for the FeedbackDatabaseConstruct. The VPC should have 2 AZs, a completely isolated subnet with no internet access, and appropriate route tables. Include VPC Flow Logs with 1-month retention. Add necessary VPC Endpoints for S3 and Secrets Manager",
+  "cdk_version": "2.178.2"
+}

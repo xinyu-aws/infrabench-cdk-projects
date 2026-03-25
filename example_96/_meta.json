@@ -1,0 +1,6 @@
+{
+  "task_id": "2589a15a-7f8a-4518-b998-403d306045fe",
+  "entry_point": "url-shortener+lambda_handler",
+  "prompt": "Implement a Lambda function handler for a URL shortener service. The handler should support two operations: creating a short URL and redirecting to the original URL. For creating a short URL, it should accept a 'targetUrl' query parameter, generate a unique short code, store the mapping in a DynamoDB table, and return the short URL. For redirection, it should accept the short code as a path parameter, look up the original URL in the DynamoDB table, and return a 301 redirect. Handle errors appropriately and include logging.",
+  "cdk_version": "2.178.2"
+}

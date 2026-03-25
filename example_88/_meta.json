@@ -1,0 +1,6 @@
+{
+  "task_id": "9810d1c3-05f8-4972-aef4-b0625bff76b9",
+  "entry_point": "sagemaker-multimodel-endpoint+sagemaker_endpoint_configuration",
+  "prompt": "Create a SageMaker endpoint configuration and endpoint. The config should be named 'MultiModel' and include a production variant with ml.m5.xlarge, 2 initial instances, and variant name 'all'. The endpoint should be named 'MultiModelEndpoint'.",
+  "cdk_version": "2.10.0"
+}

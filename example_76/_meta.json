@@ -1,0 +1,6 @@
+{
+  "task_id": "8b5a37da-3a70-427c-932c-96544e2b6c38",
+  "entry_point": "neptune+vpc_endpoints",
+  "prompt": "Create a VPC Interface endpoint for Amazon Bedrock Runtime service that allows private access from the VPC. The endpoint should be deployed in private isolated subnets, have private DNS enabled, use the vpc_endpoint_security_group for security, and have a removal policy of DESTROY. Make sure to properly name the endpoint as 'BedrockInterfaceEndpoint'.",
+  "cdk_version": "2.189.1"
+}

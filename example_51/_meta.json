@@ -1,0 +1,6 @@
+{
+  "task_id": "4d8d16fa-c579-44ea-a264-ce6fdb1fbdea",
+  "entry_point": "graphql_API_appsync_log_config",
+  "prompt": "Generate the log configuration for the AppSync API. The configuration should enable logging for all fields, does not exclude verbose content, use the provided appsync_log_role, and enable X-Ray tracing.",
+  "cdk_version": "2.178.2"
+}

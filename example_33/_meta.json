@@ -1,0 +1,6 @@
+{
+  "task_id": "38af1cd6-8f9b-4a24-bce5-f9da28e8af36",
+  "entry_point": "ctcwl-oss+cloudtrail_log_group_setup",
+  "prompt": "Generate CDK code to set up CloudTrail and CloudWatch Logs integration with the following requirements:\n1. Create a CloudWatch Logs group SvlCTCWLLogGroup\n2. Create a CloudTrail trail that sends logs to the CloudWatch Logs group and is enabled for logging\n3. Set up a subscription filter to get everything\n4. Ensure proper naming and description of resources\n5. Set destroy removal policies",
+  "cdk_version": "2.81.0"
+}

@@ -1,0 +1,6 @@
+{
+  "task_id": "a272a6d8-7519-4f74-b3ce-91de41e3ca49",
+  "entry_point": "athena-s3-glue+athena_named_queries",
+  "prompt": "Add three Athena named queries: 1) 'product-events-by-date' to fetch all product events for a specific date, 2) 'user-events-by-date' to fetch all user events for a specific date, and 3) 'all-events-by-userId' to fetch all events (both product and user) for a specific user ID, use uppercase for SQL",
+  "cdk_version": "2.115.0"
+}

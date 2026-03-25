@@ -1,0 +1,6 @@
+{
+  "task_id": "84f84927-1cb6-48d7-8f48-36723f4e607e",
+  "entry_point": "ecs_alb_security_group",
+  "prompt": "Write AWS CDK Python code to create two security groups - one for ECS and one for ALB. The ECS security group should allow all traffic within itself and accept traffic on port 8501 from the ALB security group. The ALB security group should allow all traffic within itself. Use the provided prefix variable for naming. Both security groups should be created in the specified VPC. Include all necessary imports and make sure the security group names follow the pattern {prefix}-ecs-sg and {prefix}-alb-sg.",
+  "cdk_version": "2.178.2"
+}

@@ -1,0 +1,6 @@
+{
+  "task_id": "d12401f9-8277-45a8-8ff7-6adcd85cc964",
+  "entry_point": "bedrock_agent_simple_bedrock_agent_action_groups",
+  "prompt": "Generate the action_groups configuration for the Bedrock Agent that is integrated with the Lambda function.",
+  "cdk_version": "2.178.2"
+}

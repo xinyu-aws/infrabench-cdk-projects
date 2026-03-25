@@ -1,0 +1,6 @@
+{
+  "task_id": "9e7036ee-723f-4e3b-b826-df88cf270702",
+  "entry_point": "elasticache_create_cluster",
+  "prompt": "In an AWS CDK stack, I need to create an ElastiCache Redis cluster in the private subnets of an existing VPC. First, create a subnet group for Redis using all private subnet IDs from the VPC. Then create a single-node Redis cluster using cache.t3.small instance type with redis engine. The cluster should be placed in the previously created subnet group and use the existing redis security group.",
+  "cdk_version": "2.178.2"
+}

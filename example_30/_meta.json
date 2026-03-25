@@ -1,0 +1,6 @@
+{
+  "task_id": "5790ad53-5b5b-4f05-805e-11017e8be2d8",
+  "entry_point": "contract_compliance+analysis_cognito_identity_pool",
+  "prompt": "Create an Amazon\u00a0Cognito authentication stack that meets all of the following requirements:\n\nFor user pool:\n  \u2013 Enable advanced security mode (`UserPoolAddOns.AdvancedSecurityMode = ENFORCED`).  \n  \u2013 Password policy: minimum length\u00a08 **and** require lowercase, uppercase, digits, and symbols.\n\nfor user\u00a0pool\u00a0client\n  \u2013 Belongs to the User\u00a0Pool above.  \n\nfor identity\u00a0pool\n  \u2013 `AllowUnauthenticatedIdentities` is false.  \n  \u2013 Registers the User\u00a0Pool\u00a0Client as an identity provider.  \n  \u2013 Defines a token\u2011based role mapping whose `AmbiguousRoleResolution`\n    equals AuthenticatedRole.\n\nfor IAM roles\n  \u2013 Exactly two roles: one for authenticated identities and one for unauthenticated identities.  \n",
+  "cdk_version": "2.178.2"
+}

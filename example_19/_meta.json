@@ -1,0 +1,6 @@
+{
+  "task_id": "c094d346-8afd-4ce3-9e08-3304b4297598",
+  "entry_point": "aurora_oss_kb_lambda_layers_construct",
+  "prompt": "Implement a CDK construct LambdaLayers for creating Lambda layers. The construct should create layers for AWS Lambda Powertools from arn and for all other requirements.txt files provided in layers in local assets. Use BundlingOptions, DockerImage already imported from aws_cdk. Ensure that the layers are compatible with Python 3.13 runtime and x86_64 architecture.",
+  "cdk_version": "2.178.2"
+}

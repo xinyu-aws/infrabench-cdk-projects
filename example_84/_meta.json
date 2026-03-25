@@ -1,0 +1,6 @@
+{
+  "task_id": "94270093-0c5d-4880-8647-2dc6415607b1",
+  "entry_point": "rds_add_cluster",
+  "prompt": "In an AWS CDK stack, create an RDS MySQL database instance with its associated security group. The database should be deployed in private subnets and be accessible only from the webserver security group.\n\nCreate a security group for the database that:\n- Allows inbound MySQL traffic (port 3306) from the webserver security group\n- Allows all outbound traffic by default\n- Uses the name \"db-sec-group\"\n\nCreate an RDS instance with these specifications:\n- MySQL 8.0.28 engine\n- t3.medium instance type\n- Database name 'covid'\n- Encrypted storage\n- IAM authentication enabled\n- Deletion protection disabled\n- Placed in all available private subnets with egress\n- Not publicly accessible\n- Port 3306",
+  "cdk_version": "2.178.2"
+}

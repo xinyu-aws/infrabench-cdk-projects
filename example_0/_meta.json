@@ -1,0 +1,6 @@
+{
+  "task_id": "1fcf2bcb-b792-434f-b657-922875f6a309",
+  "entry_point": "agent_collab+agent_creation",
+  "prompt": "Create a Bedrock agent using CDK with the following requirements in the CfnAgent construct\nSet the agent name, description, model and instruction from the class attributes.\nAlso, set the agent resource role ARN from the previously created role and add idle session time of 600 seconds.\nWe want the draft version to be always in sync via auto preparation and add test alias tags.\nFinally include action groups and collaboration if provided and ensure the removal policy destroys the agent when the stack is deleted",
+  "cdk_version": "2.184.1"
+}

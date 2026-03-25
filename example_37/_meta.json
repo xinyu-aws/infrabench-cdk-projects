@@ -1,0 +1,6 @@
+{
+  "task_id": "4ecae354-30e8-462a-bc3d-f44f76b00291",
+  "entry_point": "ddb-zero-etl+opensearch_data_access_policy",
+  "prompt": "Create a data access policy for our OpenSearch Serverless collection that follows these requirements:\n\n1. Build a JSON policy document that:\n   - Includes collection-level permissions (CreateCollectionItems, DeleteCollectionItems, UpdateCollectionItems, DescribeCollectionItems)\n   - Includes index-level permissions (CreateIndex, DeleteIndex, UpdateIndex, DescribeIndex, ReadDocument, WriteDocument)\n   - References resources correctly (e.g., \"collection/<name_of_collection>\")\n   - Uses wildcard notation for index resources (e.g., \"index/<name_of_collection>/*\")\n   - Sets \"data-access-rule\" as the description\n   - Includes the pipeline role ARN as a principal\n   - Optionally adds the USER_ARN as a principal if it's provided\n\n2. Create a CfnAccessPolicy resource that:\n   - Uses the STACK_RESOURCE_NAMING_PREFIX for the construct ID\n   - Sets the correct name\n   - Includes a description \"Policy for data access\"\n   - Passes the JSON policy document you created\n\n3. Make sure the policy depends on both:\n   - The collection resource\n   - The pipeline resource\n\nThe policy will control who can access and modify data in our OpenSearch collection.\n",
+  "cdk_version": "2.127.0"
+}

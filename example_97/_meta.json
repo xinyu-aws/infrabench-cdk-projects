@@ -1,0 +1,6 @@
+{
+  "task_id": "9d11faab-0940-49b0-a665-058676a4ece9",
+  "entry_point": "url-shortener+traffic_generator",
+  "prompt": "Create a CDK construct for generating HTTP traffic. Deploy a Fargate service in a specified VPC, don't give it internet access. The service should run a container 'Pinger' that sends HTTP requests to a given URL at a specified transactions per second (TPS) (task per TPS). Use local dir for image",
+  "cdk_version": "2.178.2"
+}

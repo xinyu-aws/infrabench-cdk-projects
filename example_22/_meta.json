@@ -1,0 +1,6 @@
+{
+  "task_id": "c2c9417f-8555-4ad3-bf9b-0c6d7b92143a",
+  "entry_point": "aurora_oss_kb_opensearch_collection_creation",
+  "prompt": "Generate code to create an OpenSearch Serverless collection (id AgentCollection) for storing document embeddings. Include the creation of encryption, network, and data access policies (with ids CollectionEncryptionPolicy, CollectionNetworkPolicy, DataAccessPolicy). The collection should be configured for vector search. Use the provided variables and grant knowledgebase role permission to use all OpenSearch Serverless APIs.",
+  "cdk_version": "2.178.2"
+}

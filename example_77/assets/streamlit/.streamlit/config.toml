@@ -1,0 +1,13 @@
+[server]
+enableCORS=false
+enableWebsocketCompression=false
+enableXsrfProtection=false
+headless=true
+maxUploadSize=500
+enableStaticServing = true
+
+[browser]
+gatherUsageStats=false
+
+[theme]
+base="light"

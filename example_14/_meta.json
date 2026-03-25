@@ -1,0 +1,6 @@
+{
+  "task_id": "7ef175d5-03f5-4add-9515-e75e299ce083",
+  "entry_point": "aurora_oss_kb_feedback_db_construct",
+  "prompt": "Create FeedbackDatabaseConstruct for setting up an Aurora Serverless v2 PostgreSQL database for storing feedback data. Its cluster should have a minimum capacity of 0.5 ACU and a maximum of 1 ACU. Include the creation of a VPC with a completely isolated subnet with no internet access but VPC Endpoints for S3 and Secrets Manager, necessary security groups, and a Lambda function to initialize the database with data from an S3 bucket (use exsiting code from assets). The construct should also set up an EventBridge rule to trigger the Lambda function when new csv file with data (called feedback_table_name) is uploaded to S3 under source_path.",
+  "cdk_version": "2.178.2"
+}

@@ -1,0 +1,6 @@
+{
+  "task_id": "cb16e195-6b77-4eb1-a048-5c1796eb1a49",
+  "entry_point": "langfuse-v3+service_discovery",
+  "prompt": "Create a ServiceDiscoveryStack class that implements AWS Cloud Map for service discovery in the Langfuse application. Your implementation should:\n\n1. Create a private DNS namespace:\n   - Use 'langfuse.local' as the default name, but allow overriding via context variable\n   - Tag the namespace with Name=\"langfuse\"\n\n2. Create a service within this namespace with:\n   - Name: \"clickhouse\"\n   - Set up IPv4 address records (A records) so services can find it by hostname\n   - Make DNS records refresh quickly with a 10-second time-to-live\n   - Add a simple health check that marks instances unhealthy after a single failure\n   - Tag the service with Name=\"langfuse_clickhouse\"\n\n3. Make both the namespace and service available as properties of the stack\n\n4. Export ServiceName and NamespaceName as CloudFormation outputs\n\nThe service will be used by ECS tasks to discover and connect to the Clickhouse database.\n",
+  "cdk_version": "2.177.0"
+}

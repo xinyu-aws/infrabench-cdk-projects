@@ -1,0 +1,6 @@
+{
+  "task_id": "ed47c35b-4e67-435f-9239-d97386bed053",
+  "entry_point": "aurora_oss_kb_lambda_layer_creation",
+  "prompt": "Generate a function _create_layer_from_asset to create a Lambda Layer from an S3 asset with passed layer name and description. It should create a bundling option using the Lambda runtime's Docker image, execute a pip install command (path_to_layer_assets is the location of the asset that contains a `requirements.txt` file), and create a LayerVersion using the resulting asset. The layer should have a DESTROY removal policy and compatible runtime and architecture as defined in LambdaLayers construct.",
+  "cdk_version": "2.178.2"
+}

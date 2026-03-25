@@ -1,0 +1,6 @@
+{
+  "task_id": "8bab7969-e07a-4604-9486-ec5a626e2559",
+  "entry_point": "contract_compliance+analysis_apigateway_constructs",
+  "prompt": "Add a regional AWS\u00a0WAF\u00a0v2 Web\u00a0ACL in front of an API\u00a0Gateway REST\u00a0API with the following exact configuration:\n\n\u2022 Web\u00a0ACL\n  \u2013 Scope must be `REGIONAL`.  \n  \u2013 Default action is Allow (no blocking).  \n  \u2013 Visibility\u2011config enables CloudWatch metrics and sampled\u2011requests, with a metric name that ends in \u201c\u2011WebACL\u201d.  \n  \u2013 Exactly one rule:\n    \u2022 Name AWSManagedRules, priority 0.  \n    \u2022 Statement is an AWS\u2011managed rule group: `VendorName = AWS`, `Name = AWSManagedRulesCommonRuleSet`.  \n    \u2022 Override action is Count (not Block).  \n    \u2022 Rule\u2019s visibility\u2011config also sends metrics and uses a metric name that ends in \u201c\u2011WebACL\u2011AWSManagedRules\u201d.\n\n\u2022 Association\n  \u2013 Create a `AWS::WAFv2::WebACLAssociation` that attaches the Web\u00a0ACL to the API\u00a0Gateway stage produced by this construct.  \n  \u2013 `ResourceArn` must match the form  \n    `arn:aws:apigateway:<region>::/restapis/<RestApiId>/stages/<StageName>`.\n\nExactly one Web\u00a0ACL and one Web\u00a0ACL\u00a0Association must exist.\n",
+  "cdk_version": "2.178.2"
+}

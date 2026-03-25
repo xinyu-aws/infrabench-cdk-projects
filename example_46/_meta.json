@@ -1,0 +1,6 @@
+{
+  "task_id": "2909d2a9-346a-4a5f-a800-0271ef5e3cca",
+  "entry_point": "fargate_frontend_cloudfront_distribution",
+  "prompt": "Create a CloudFront distribution that redirects HTTP traffic to HTTPS and allows all HTTP methods. It should be configured with caching disabled and use the ALL_VIEWER origin request policy. \n\nMake sure to enable logging with cookie inclusion, and add the authentication function we created earlier to handle viewer requests. The distribution should also support modern protocols like HTTP/2 and IPv6.",
+  "cdk_version": "2.178.2"
+}

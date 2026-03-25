@@ -1,0 +1,24 @@
+[build-system]
+requires = ["poetry-core>=1.6.1"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+name = "frontend"
+version = "0.1.0"
+description = "Frontend of Situation Report."
+
+[tool.poetry.dependencies]
+python = "~3.13.0"
+boto3 = "^1.35.6"
+langchain = "0.0.246"
+streamlit = "1.35.0"
+setuptools = "^75.3.0"
+st-pages = "~0.4.3"
+watchdog = "~3.0.0"
+pyjwt = "~2.7.0"
+python-dotenv = "~1.0.0"
+qrcode = "^7.4.2"
+rel = "^0.4.9"
+websocket-client = "^1.6.2"
+aiohttp = "^3.8.5"
+asyncio = "^3.4.3"

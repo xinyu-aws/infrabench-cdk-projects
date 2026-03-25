@@ -1,0 +1,6 @@
+{
+  "task_id": "5878da8d-3265-4920-b3d7-1e1e440ced72",
+  "entry_point": "stepfunctions_state_machine_creation",
+  "prompt": "Create the state machine using defined chain with timeout to 5 minutes. Name it 'StateMachine'.",
+  "cdk_version": "2.178.2"
+}

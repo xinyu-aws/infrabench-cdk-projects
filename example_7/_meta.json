@@ -1,0 +1,6 @@
+{
+  "task_id": "a7cee9d3-9e68-4ed7-a4f0-78e807b12351",
+  "entry_point": "api-eventbridge-lambda+kinesis_firehose_consumer",
+  "prompt": "Generate code for an EventBridge consumer that uses Kinesis Firehose. Use a new s3 bucket, create a role for Firehose with wildcart permissions to do anything in this bucket. Create a delivery stream with the bucket as destination, 1 min buffering, not compressed. Finally, create an EventBridge rule that targets this stream with events from the company app source.",
+  "cdk_version": "2.178.2"
+}

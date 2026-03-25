@@ -1,0 +1,6 @@
+{
+  "task_id": "bf0c4662-52df-4ae9-bd31-b321ebcf69ff",
+  "entry_point": "stepfunctions_lambda_function_configuration",
+  "prompt": "Add missing lambda functions, use Python 3.9 runtime and code from lambdas dir, their id should be the variables names in camelcase",
+  "cdk_version": "2.178.2"
+}

@@ -1,0 +1,6 @@
+{
+  "task_id": "a6179540-6ccf-4608-b60f-197fccd35c9d",
+  "entry_point": "contract_compliance+analysis_pool_gateway",
+  "prompt": "Create two constructs:\n\n1.\u00a0A Cognito User Pool\n   \u2022 Advanced\u2011security mode set to ENFORCED.  \n   \u2022 Passwords must be at least 8\u00a0characters and require lowercase, uppercase, digits and symbols.\n\n2.\u00a0A REST\u00a0API (API\u00a0Gateway) that\n   \u2022 Uses the User\u00a0Pool above as a Cognito\u2011user\u2011pools authorizer.  \n   \u2022 Enables full CORS (all origins, all methods, default headers plus Access\u2011Control\u2011Allow\u2011Origin).  \n   \u2022 Writes access logs to a dedicated CloudWatch log group.  \n   \u2022 Deploys a stage named api with INFO\u2011level execution logging and X\u2011Ray tracing enabled.  \n\nExactly one User\u00a0Pool and one RestApi must exist, and the authorizer has to be attached to the RestApi.\n",
+  "cdk_version": "2.178.2"
+}

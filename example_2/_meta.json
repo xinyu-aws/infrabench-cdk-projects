@@ -1,0 +1,6 @@
+{
+  "task_id": "f285aa9f-1e95-406d-9db6-f494131ef67d",
+  "entry_point": "amazon_connect_firehose_delivery_stream",
+  "prompt": "Create a Kinesis Firehose delivery stream for Contact Trace Records. Configure it so that provider applications access the stream directly. Connect it to the S3 bucket with call recordings and configure buffering to flush every 60 seconds. Encrypt S3 and the delivery stream with a customer managed KMS key.",
+  "cdk_version": "2.153.0"
+}

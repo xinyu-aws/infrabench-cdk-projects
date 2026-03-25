@@ -1,0 +1,6 @@
+{
+  "task_id": "9d5d8663-b5f2-40c5-b1ec-80e644ac6933",
+  "entry_point": "aurora_oss_kb_lambda_layers_creation",
+  "prompt": "Generate CDK code to create Lambda layers for all provided layers using _create_layer_from_asset",
+  "cdk_version": "2.178.2"
+}

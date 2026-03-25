@@ -1,0 +1,6 @@
+{
+  "task_id": "eff94f06-3566-4490-8276-17f64cd0a15d",
+  "entry_point": "aurora_oss_kb_kb_internal_docs_construct",
+  "prompt": "Generate a CDK construct for creating an Amazon Bedrock Knowledge Base with OpenSearch Serverless as the vector store. The construct should include the creation of the OpenSearch Serverless collection, necessary IAM roles and policies, and the Bedrock Knowledge Base itself. Use the provided parameters in the constructor to configure the Knowledge Base and related resources.",
+  "cdk_version": "2.178.2"
+}

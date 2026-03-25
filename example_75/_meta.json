@@ -1,0 +1,6 @@
+{
+  "task_id": "72364efa-3e5f-4f60-839f-cebc7cadd9fb",
+  "entry_point": "neptune+lambda_security_groups_fix",
+  "prompt": "Fix the Lambda function security group configuration to ensure the function can access Bedrock services through the VPC endpoint. Currently, the Lambda function can connect to Neptune but is having issues accessing Bedrock services despite having the VPC endpoint configured. Ensure proper security group assignment while keeping the Neptune security group that's already assigned.",
+  "cdk_version": "2.189.1"
+}

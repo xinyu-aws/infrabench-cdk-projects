@@ -1,0 +1,6 @@
+{
+  "task_id": "a6a10330-c441-4b8f-9e7c-e7557bea509c",
+  "entry_point": "ssh-into-emr-cluster+emr_cluster_configuration",
+  "prompt": "Create an EMR cluster using AWS CDK that meets our data processing needs. Your implementation should:\n\n1. Set up a cluster named \"emr_cluster_cdk_pattern\" running EMR release 6.8.0 with Spark installed\n\n2. Configure the compute resources with:\n   - A master node using one m6g.xlarge instance (on demand)\n   - A core node group with two m6g.xlarge instances (on demand)\n   - The EC2 key pair named \"emr_test\" for SSH access\n   - Deployment in a private subnet of our VPC\n\n3. Implement proper security with:\n   - An additional security group attached to the master node to allow SSH access\n   - A security configuration for encryption at rest\n   - Appropriate IAM roles for the EMR service and EC2 instance profile\n\n4. Set up operational features:\n   - Auto-termination after 1 hour of idle\n   - Logging to an S3 bucket with path format \"s3://{bucket_name}/{region}/elasticmapreduce_logs/\"\n\n5. Ensure the cluster depends on the VPC to prevent deployment timing issues\n\n",
+  "cdk_version": "2.115.0"
+}

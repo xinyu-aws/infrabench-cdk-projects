@@ -1,0 +1,6 @@
+{
+  "task_id": "7c2b171a-954f-45be-82f3-99c64cef2679",
+  "entry_point": "fargate_frontend_fargate_service_creation",
+  "prompt": "Set up a Fargate service that can reach external services but remains internal. The service needs time to warm up before health checks kick in. Use relevant things we created earlier, don't add redundant connections.",
+  "cdk_version": "2.178.2"
+}

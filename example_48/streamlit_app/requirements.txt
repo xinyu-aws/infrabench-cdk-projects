@@ -1,0 +1,6 @@
+streamlit
+boto3
+requests
+requests-toolbelt
+aws-requests-auth
+websockets

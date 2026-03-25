@@ -1,0 +1,6 @@
+{
+  "task_id": "19d36d01-de6b-4943-8723-b8be10f55006",
+  "entry_point": "opensearch-simple-domain+opensearch_config_values",
+  "prompt": "Hey, we need to set up some configs for our OpenSearch domain. Our data science team is going to be running some heavy analytics, so let's make sure we have the right setup.\n\nFor the cluster capacity, we should have a few dedicated master nodes to keep things stable - I'm thinking 3 of those small t3 search instances should do the trick. And for the actual data processing, let's use the 3 same type nodes but bump those up to medium since they'll be doing the heavy lifting.\n\nStorage-wise, the team mentioned they need GP3 volumes - 10GB per node should be sufficient for now.\n\nOh, and security is a big concern for this project. Make sure we enable encryption at rest and that node-to-node communication is encrypted too. We'll need to enforce HTTPS for all traffic to the domain as well.\n\nFor user management, let's set up that fine-grained access control with an internal user database. Create a master user called \"admin-user\" - use a secret for the password.\n\nSince this is going to be a production system, we should distribute it across availability zones for resilience - let's use all 3 AZs in our region.\n\n",
+  "cdk_version": "2.59.0"
+}

@@ -1,0 +1,6 @@
+{
+  "task_id": "477d6147-587e-447c-8185-2d7b3f6883b1",
+  "entry_point": "ctcwl-oss+opensearch_serverless_collection",
+  "prompt": "Create an OpenSearch Serverless setup with the following components:\n\n1. Set up a network security policy named \"svlctcwlnetwork\" that:\n   - Allows access from our VPC endpoint\n   - Restricts collection access to the VPC endpoint only\n   - Allows public access specifically for dashboards\n   - Includes a description mentioning the collection name\n\n2. Create an encryption security policy SvlCTCWLEncryption named \"svlctcwlencryption\" that:\n   - Uses AWS-owned keys for encryption\n   - Applies to our collection\n   - Includes a description mentioning AWS-owned keys and the collection name\n\n3. Create a time series collection named \"ctcollection\" that:\n   - Depends on the encryption policy being created first\n\n4. Set up a data access policy named \"svlctcwldata\" that:\n   - Grants full permissions (aoss:*) to both the collection and its indexes\n   - Includes the Lambda function's role ARN\n   - Includes a description mentioning data access for the collection and the collection name\n\nThe collection will be used to store CloudTrail logs processed by our Lambda function.\n",
+  "cdk_version": "2.81.0"
+}

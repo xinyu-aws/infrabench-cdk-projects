@@ -1,0 +1,6 @@
+{
+  "task_id": "43b2f490-b97c-4429-a8c6-e0a0fc493bbf",
+  "entry_point": "aurora_oss_kb_knowledge_base_creation",
+  "prompt": "Generate CDK code to create a Bedrock Knowledge Base with the provided parameters. Configure it for vector storage using OpenSearch Serverless. Make sure it's compatible with index_creator",
+  "cdk_version": "2.178.2"
+}

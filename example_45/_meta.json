@@ -1,0 +1,6 @@
+{
+  "task_id": "4c42dd61-731c-4e2e-8f66-6cfb86de04f6",
+  "entry_point": "fargate_frontend_alb_security_group",
+  "prompt": "Create an Application Load Balancer (ALB) security group (with id 'LoadBalancerSG' and name ending with '-alb-sg') that allows in traffic only from CloudFront for the region on port 80. Allow all traffic within the group.",
+  "cdk_version": "2.178.2"
+}

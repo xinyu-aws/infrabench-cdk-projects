@@ -1,0 +1,6 @@
+{
+  "task_id": "b06c81b2-e21a-4ea9-b5c1-728b1537bf51",
+  "entry_point": "fargate_frontend_vpc_flow_logs",
+  "prompt": "Generate code to create and configure VPC Flow Logs for the VPC. The Flow Logs should be stored in a CloudWatch Log Group with a retention period of one month. Use an IAM role for VPC Flow Logs and configure the logs to capture all traffic types with a maximum aggregation interval of one minute.",
+  "cdk_version": "2.178.2"
+}

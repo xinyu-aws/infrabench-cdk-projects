@@ -1,0 +1,6 @@
+{
+  "task_id": "05a7dfee-5a7a-4668-b3ec-511a39fef5c9",
+  "entry_point": "aurora_oss_kb_aurora_serverless_cluster",
+  "prompt": "Generate CDK code to create an Aurora Serverless v2 cluster with the following requirements: use PostgreSQL 15.10, enable IAM authentication, set deletion protection, use port 5433, enable storage encryption, set backup retention to 7 days, and add rotation for a single user. The cluster should have a minimum capacity of 0.5 ACU and a maximum of 1 ACU. Use the provided VPC, security groups, and parameter group. Name the database 'feedback_db'.",
+  "cdk_version": "2.178.2"
+}

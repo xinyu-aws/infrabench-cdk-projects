@@ -1,0 +1,6 @@
+{
+  "task_id": "b6f00ca1-21e7-4c8f-9481-a7d59c4ba013",
+  "entry_point": "athena-s3-glue+athena_workgroup_setup",
+  "prompt": "Create an Athena WorkGroup named 'log-auditing'. Configure it to store query results in the query output bucket. Add free managed encryption for it.",
+  "cdk_version": "2.115.0"
+}

@@ -1,0 +1,6 @@
+{
+  "task_id": "6c92d2ef-64b4-4b7d-959f-31763b86f7e9",
+  "entry_point": "bedrock_agent_simple_bedrock_agent_config",
+  "prompt": "Generate the Bedrock Agent configuration using AWS CDK. Use configuration parameters defined earlier, use auto prepare set to true, description including the current date and time in format YYYY-MM-DD HH:MM or YYYY/MM/DD HH:MM, idle session TTL of 1800 seconds. Include one action group named 'TemperatureActionGroup' with a description, Lambda function executor, and two functions: 'get_current_temperature' and 'get_tomorrows_temperature'. Each function should have a 'city' parameter of type string that is required.",
+  "cdk_version": "2.178.2"
+}

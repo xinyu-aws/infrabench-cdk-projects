@@ -1,0 +1,6 @@
+{
+  "task_id": "6fd1927b-54d2-4880-94cc-62dc2e8bf002",
+  "entry_point": "os-vpc-provision+opensearch_dashboards_asset_1",
+  "prompt": "Add a dashboards asset to the OpenSearch stack that will be deployed to the EC2 instance. Specifically:\n\n1. Create an Asset construct that references the OpenSearch Dashboards export file relative to the current directory\n\n2. Grant the EC2 instance's IAM role read permissions to this asset so it can download the file\n\n3. Add an S3 download command to the instance's user data and store the returned local path in a variable\n\nThe dashboard asset will be used later in the user data script to import sample web logs visualizations into OpenSearch Dashboards.\n",
+  "cdk_version": "2.35.0"
+}

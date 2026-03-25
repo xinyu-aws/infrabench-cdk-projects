@@ -1,0 +1,6 @@
+{
+  "task_id": "701c2914-f10b-443e-9f8c-0cbebd57f878",
+  "entry_point": "opensearchrole+opensearch_indexing_role",
+  "prompt": "Create an IAM role with role name 'OpenSearchServerlessDataIndexingRole' with the following requirements\n1) The role should have a managed policy of the basic AWS lambda execution role.\n2) It should allow Lambda service to assume this role \n    * Includes a condition that restricts role assumption to the current account\n3) Create an inline policy named 'OpenSearchAccess' with:\n    * A statement with Sid APIAccessAll that grants all access to open search api and batch collection and listing users on all resources\n    with a condition that only allows access when like 'prod' environments\n    * A second statement with Sid 'CloudWatchLogging' that grants permissions for CloudWatch logging for creating groups & logs and putting events.\n4) Finally, tag the resource with Environment: Production.\nUse only L1 CDK constructs (CfnRole).",
+  "cdk_version": "2.185.0"
+}

@@ -1,0 +1,6 @@
+{
+  "task_id": "15ca3fbd-8a2f-4713-bf8a-bad99c105538",
+  "entry_point": "lambda_layer_creation_pip_requirements",
+  "prompt": "Create a method to build Lambda layers from Python requirements. The method should accept layer name, path to assets containing requirements.txt, and layer description. Use Docker bundling to install packages, ensure architecture compatibility, and create layer version with proper runtime compatibility. The bundling should use the Lambda runtime's Docker image and install packages to /asset-output/python directory, without pip caching.",
+  "cdk_version": "2.175.0"
+}

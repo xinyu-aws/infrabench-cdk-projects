@@ -1,0 +1,6 @@
+{
+  "task_id": "b9b1dfe9-eddc-4093-a4c5-019e75adcd8d",
+  "entry_point": "graphql_api_lambda_stream_handler",
+  "prompt": "Generate a Lambda function handler for the stream_handler that processes events from Bedrock Agent Runtime. The handler should invoke the agent, process the response stream, extract relevant information from each event, and publish updates to AppSync. Include error handling and logging. Use the existing helper functions like process_trace_step and publish_to_appsync.",
+  "cdk_version": "2.178.2"
+}

@@ -1,0 +1,6 @@
+{
+  "task_id": "347568c2-4bc4-498e-8e74-3404816739c4",
+  "entry_point": "whatsapp+iam_policy",
+  "prompt": "Create CDK code to add IAM policies to a Lambda function, granting permissions for social-messaging, transcribe, and bedrock services. \nThe policies should have separate policies for\n1) allow sending whatsapp messages and getting media from them for all cell numbers in all regions and accounts\n2) access to any transcribe action on all resources\n3) and access to invoke* all agents, inference profiles and models in oregon",
+  "cdk_version": "2.178.2"
+}

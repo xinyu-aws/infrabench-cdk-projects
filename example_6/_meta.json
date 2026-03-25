@@ -1,0 +1,6 @@
+{
+  "task_id": "837f7faf-8277-41ab-a024-05e8c9c2323c",
+  "entry_point": "api-eventbridge-lambda+eventbridge_multi_consumer",
+  "prompt": "Generate code for two event bridge rules for target lambdas (eventConsumer1Lambda and eventConsumer2Lambda), python 3.8. The rules should filter events from the company app source and have description 'Approved Transactions'",
+  "cdk_version": "2.178.2"
+}

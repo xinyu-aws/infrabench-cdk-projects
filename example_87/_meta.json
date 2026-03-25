@@ -1,0 +1,6 @@
+{
+  "task_id": "7b03e526-140c-4f03-9d05-fd2508c95da1",
+  "entry_point": "s3_server_access_logs_bucket",
+  "prompt": "Create an S3 bucket construct for storing server access logs. The bucket should enforce SSL, block all public access, use S3-managed encryption, and auto-delete objects upon removal. Add bucket policy to allow access from logging services including delivery.logs.amazonaws.com, logging.s3.amazonaws.com, and ELB logging service based on region. The bucket name should follow the pattern: {stack_name}-server-access-logs-{account_id}.",
+  "cdk_version": "2.178.2"
+}

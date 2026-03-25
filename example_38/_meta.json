@@ -1,0 +1,6 @@
+{
+  "task_id": "1b8bd50b-64f9-44e3-ad98-9ad05f4d91a8",
+  "entry_point": "ddb-zero-etl+opensearch_ingestion_pipeline",
+  "prompt": "Create an OpenSearch Ingestion pipeline for our DynamoDB to OpenSearch zero-ETL solution. Your implementation should:\n\n1. Set up a CloudWatch log group with:\n   - A path following the pattern \"/aws/vendedlogs/OpenSearchIngestion/<name of the pipeline>/audit-logs\"\n   - 3-day log retention\n   - delete policy for removal\n\n2. Create a pipeline:\n   - correct name and configuration\n   - Scaling configuration of 1 minimum unit and 4 maximum units\n   - Pipeline configuration from the get_pipeline_configuration method (passing the table ARN, role ARN, and collection endpoint)\n   - Logging enabled and directed to the CloudWatch log group you created\n\n3. Make sure the pipeline depends on the collection\n\nUse the STACK_RESOURCE_NAMING_PREFIX for construct IDs to maintain naming consistency with the rest of the stack.\n",
+  "cdk_version": "2.127.0"
+}

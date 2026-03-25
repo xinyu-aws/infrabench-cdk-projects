@@ -1,0 +1,6 @@
+{
+  "task_id": "498990c5-eb77-4780-a813-d02bb3cbfc2b",
+  "entry_point": "api-sqs-lambda+api_gw_sqs_integration",
+  "prompt": "Generate code for creating an API Gateway integration with SQS. The integration should include an IntegrationResponse with a 200 status code and an empty JSON response template. In the options include this response, set a request template for 'application/json' to send a message to SQS with the Content-Type header 'application/x-www-form-urlencoded', ensure all requests are properly formatted. Finally, create an AwsIntegration for SQS with POST method, using the account ID and queue name in the path",
+  "cdk_version": "2.178.2"
+}

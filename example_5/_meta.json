@@ -1,0 +1,6 @@
+{
+  "task_id": "67ad6ef1-fb3e-45e6-b5e1-83ae385528b5",
+  "entry_point": "api-eventbridge-lambda+api_gateway_integration",
+  "prompt": "Generate code to create an API Gateway SampleAPI-EventBridge-Multi-Consumer that integrates with the event producer with proxy integration. Do not add a catch-all route in api routing (use proxy=False). Add a resource named 'items' to the root of the API and create a POST method for this resource.",
+  "cdk_version": "2.178.2"
+}

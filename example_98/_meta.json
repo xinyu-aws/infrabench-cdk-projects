@@ -1,0 +1,6 @@
+{
+  "task_id": "152076be-479d-40e2-944d-bf0d9a5d54ad",
+  "entry_point": "url-shortener+url_shortener_stack",
+  "prompt": "Generate missing stacks for a URL shortener application. Main stack for url shortening and another stack to use GenGen.\n\nFor main stack create a serverless URL shortening service with these core components:\n- A DynamoDB table for storing URL mappings with:\n  - 'id' as the hash key (string type)\n  - Read capacity of 10 units and write capacity of 5 units\n\n- A Python 3.7 Lambda function that:\n  - Handles both URL creation and redirection\n  - Has a 5-minute timeout\n  - Can access the DynamoDB table name via environment variables (TABLE_NAME)\n  - Has full permissions to perform all read/write operations on the table\n\n- An API Gateway setup that:\n  - Exposes the Lambda function endpoints\n  - Integrates with a custom domain 'go.yourdomain.com'\n  - Includes proper DNS configuration with Route53 A records\n\nThe service should support two main operations:\n1. Creating shortened URLs by generating unique IDs\n2. Redirecting short URLs to their original destinations\n\nPlease include all necessary IAM permissions and DNS configurations to make the service fully functional.",
+  "cdk_version": "2.178.2"
+}

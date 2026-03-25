@@ -1,0 +1,6 @@
+{
+  "task_id": "0cf71df6-2726-42b4-a9ed-51de32ecfbb3",
+  "entry_point": "bedrock_agent_simple_action_group_lambda_handler",
+  "prompt": "Generate a Lambda handler function for a Bedrock Agent action group in correct format. \n- For incorrect function name return 'Invalid function'\n- return temperature as string, now in Berlin = '0\u00b0C', Paris = '25\u00b0C', tomorrow in Berlin = '-10\u00b0C', Paris = '26\u00b0C'\n- should work for 'Berlin' and 'Paris', for other cities return 'Unknown city'\n- error message for missing city should be 'Missing required parameter city'",
+  "cdk_version": "2.178.2"
+}

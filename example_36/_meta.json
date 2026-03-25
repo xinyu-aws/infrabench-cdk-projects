@@ -1,0 +1,6 @@
+{
+  "task_id": "bcb4b057-172a-4f77-84df-bfea66263a90",
+  "entry_point": "ddb-zero-etl+dynamodb_table_creation",
+  "prompt": "Create a DynamoDB table for our zero-ETL pipeline that will be deployed as a global table in CloudFormation. The table should:\n\n1. Make sure it has the correct name\n2. Have a string partition key 'id' and number sort key 'timestamp'\n3. Configure on demand billing to handle unpredictable workloads\n4. Enable point-in-time recovery for data protection\n5. Set up NEW_IMAGE stream view type to capture data changes\n6. Apply a deletion policy for clean teardown during testing\n\nThe table will be used as the source for our OpenSearch Serverless zero-ETL pipeline, so make sure it's properly configured to support change data capture.\n",
+  "cdk_version": "2.127.0"
+}

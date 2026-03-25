@@ -1,0 +1,6 @@
+{
+  "task_id": "de8e5c4d-00f9-4af9-9c6d-40b0a38160a8",
+  "entry_point": "amazon_connect+queues_custom_resource",
+  "prompt": "Create an AWS CDK custom resource that lists Amazon Connect queues for a given instance ID. \nLimit the results to 1 queue and store the queue list as a response field named 'QueueSummaryList'.\nAlso ensure the output should be specified in the QueueSummaryList part of the response.\nNote: use a physical resource id QueueList for the custom resource",
+  "cdk_version": "2.178.2"
+}

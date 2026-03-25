@@ -1,0 +1,6 @@
+{
+  "task_id": "055edc32-2031-4f5a-a316-cffc6f37632e",
+  "entry_point": "langfuse-v3+efs_clickhouse",
+  "prompt": "Create an EFSStack class for Clickhouse data storage that:\n\n1. Sets up two security groups in the provided VPC:\n   - An inbound security group that allows all outbound traffic and is tagged with Name=\"efs-inbound-sg\"\n   - An outbound security group that restricts outbound traffic and is tagged with Name=\"efs-outbound-sg\"\n\n2. Configures NFS traffic rules (port 2049) between the security groups:\n   - Allow inbound traffic from the inbound security group to the outbound security group\n   - Allow outbound traffic from the outbound security group to the inbound security group\n\n3. Creates an EFS file system with:\n   - General purpose performance\n   - Destruction removal policy\n   - Deployment in private subnets with egress\n   - The outbound security group attached\n   - A tag of Name=\"clickhouse-data\"\n   - resource policy allowing ClientMount action for any principal when accessed via mount target\n\n5. Exports the following as CloudFormation outputs, with names ending with \"-<outputname>\":\n   - EFSInboundSecurityGroupId\n   - EFSOutboundSecurityGroupId\n   - EFSFileSystemId\n   - EFSFileSystemArn\n\nMake both security groups available as properties of the stack for use by other stacks.\n",
+  "cdk_version": "2.177.0"
+}

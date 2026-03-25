@@ -1,0 +1,6 @@
+{
+  "task_id": "73384e0c-0f2b-4905-9098-93370b991601",
+  "entry_point": "neptune+cluster_configuration",
+  "prompt": "Create a Neptune serverless database cluster with the following specifications:\n- Deploy in the provided VPC in private isolated subnets\n- Use serverless instance type with scaling configuration from 1 to 3 Neptune Capacity Units\n- Configure security groups for the cluster\n- Set up storage encryption\n- Configure backup retention for 30 days\n- Enable deletion protection\n- Copy tags to snapshots\n- Apply a RETAIN removal policy to preserve the database on stack deletion",
+  "cdk_version": "2.189.1"
+}

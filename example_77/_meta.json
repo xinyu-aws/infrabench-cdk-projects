@@ -1,0 +1,6 @@
+{
+  "task_id": "0c1bfb8e-54f9-46b8-91a1-5add3c4097b9",
+  "entry_point": "neptune_add_subnet_cluster",
+  "prompt": "I need help creating an AWS Neptune database cluster using CDK in Python. I want to create a Neptune DB subnet group that uses private subnets with egress from an existing VPC, has a custom subnet group name starting with the prefix variable, and includes a description. Then create a Neptune serverless DB cluster that uses this subnet group, connects to an existing security group, associates with an existing IAM role, uses engine version 1.2.1.0, and has serverless scaling configuration with min capacity 1.0 and max capacity 5.0. The cluster should have a custom cluster identifier starting with the prefix variable. Please provide the CDK code to create both the subnet group and Neptune cluster using the aws_neptune module.",
+  "cdk_version": "2.178.2"
+}

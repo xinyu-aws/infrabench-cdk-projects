@@ -1,0 +1,6 @@
+{
+  "task_id": "ea4045bb-010f-4bbd-91a8-5da9c70e7eb6",
+  "entry_point": "stepfunctions_step_functions_definition",
+  "prompt": "Create chain for step function: submit a job (id 'Submit Job'), wait for 30 seconds (id 'Wait 30 Seconds'), check the job status, and make a choice (id 'Job Complete?') - either fail (id 'Fail'), succeed (id 'Succeeded'), or continue waiting.",
+  "cdk_version": "2.178.2"
+}

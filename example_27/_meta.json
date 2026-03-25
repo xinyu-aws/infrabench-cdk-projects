@@ -1,0 +1,6 @@
+{
+  "task_id": "3170f0a7-a537-451b-9eb6-bc830fb358b9",
+  "entry_point": "bedrock_agent_simple_bedrock_agent_role_policies",
+  "prompt": "Generate IAM policies for the Bedrock Agent role. Include policies for invoking the model and invoking the action group lambda function. Ensure least privilege principle is followed.",
+  "cdk_version": "2.178.2"
+}

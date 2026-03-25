@@ -1,0 +1,6 @@
+{
+  "task_id": "1a566836-8a29-4318-909c-8861031d44bc",
+  "entry_point": "apigw_add_get",
+  "prompt": "Generate Python AWS CDK code to create an API Gateway REST API named 'MultiStageApi' with deployments disabled. Add a /stage_info resource with a GET method using IAM authorization. Configure AWS Lambda integration using stage variables for the function alias (${stageVariables.lambdaAlias}), with proxy integration enabled and using the current region. The Lambda integration path should follow the format '2015-03-31/functions/{function_arn}:${stageVariables.lambdaAlias}/invocations'.",
+  "cdk_version": "2.178.2"
+}
