@@ -1,8 +1,10 @@
 from aws_cdk import (
     Stack,
+    RemovalPolicy,
     aws_apigateway as apigw,
     aws_lambda as _lambda,
     aws_iam as iam,
+    aws_logs as logs,
     Aws, CfnOutput
 )
 from constructs import Construct
@@ -45,12 +47,19 @@ class ApiStagesLambdaStack(Stack):
         )
 
         prod_deployment = apigw.Deployment(self, "ProdApiDeployment", api=api)    
+        prod_access_log_group = logs.LogGroup(self, "ProdApiAccessLogs",
+            retention=logs.RetentionDays.ONE_MONTH,
+            removal_policy=RemovalPolicy.DESTROY,
+        )
+
         prod_stage = apigw.Stage(self, "ProdApiStage",
             deployment=prod_deployment,
             stage_name="prod",
             variables={
                 "lambdaAlias": prod_alias.alias_name
-            }
+            },
+            access_log_destination=apigw.LogGroupLogDestination(prod_access_log_group),
+            access_log_format=apigw.AccessLogFormat.json_with_standard_fields(),
         )
 
         # NOTE: We use this method of permissioning to further restrict 
