@@ -125,7 +125,7 @@ class AmazonConnectStack(Stack):
                 key_arn=call_recordings_key.key_arn
             ),
             s3_destination_configuration=firehose.CfnDeliveryStream.S3DestinationConfigurationProperty(
-                bucket_arn=call_recordings_bucket.bucket_arn,
+                bucket_arn=scheduled_reports_bucket.bucket_arn,
                 prefix="ctr/",
                 role_arn=ctr_delivery_stream_role.role_arn,
                 buffering_hints=firehose.CfnDeliveryStream.BufferingHintsProperty(
