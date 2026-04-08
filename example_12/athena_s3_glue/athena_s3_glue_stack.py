@@ -64,8 +64,7 @@ class AthenaS3GlueStack(Stack):
                         role=glue_crawler_role.role_name,
                         targets={
                             "s3Targets": [
-                                {"path": f's3://{logs_bucket.bucket_name}/products'},
-                                {"path": f's3://{logs_bucket.bucket_name}/users'}
+                                {"path": f's3://{logs_bucket.bucket_name}/'}
                             ]
                         })
 
