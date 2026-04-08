@@ -51,7 +51,7 @@ class ApiSqsLambdaStack(Stack):
         #Create AWS Integration Object for SQS: https://docs.aws.amazon.com/cdk/api/latest/python/aws_cdk.aws_apigateway/AwsIntegration.html
         api_resource_sqs_integration = apigw.AwsIntegration(
             service="sqs",
-            integration_http_method="POST",
+            integration_http_method="GET",
             path="{}/{}".format(Aws.ACCOUNT_ID, queue.queue_name),
             options=api_integration_options
         )
