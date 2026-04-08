@@ -13,8 +13,16 @@ class ApiSqsLambdaStack(Stack):
     def __init__(self, scope: Construct, id: str, **kwargs) -> None:
         super().__init__(scope, id, **kwargs)
 
-        #Create the SQS queue
-        queue = sqs.Queue(self, "SQSQueue")
+        #Create a dead-letter queue for failed messages
+        dlq = sqs.Queue(self, "SQSDeadLetterQueue")
+
+        #Create the SQS queue with DLQ
+        queue = sqs.Queue(self, "SQSQueue",
+            dead_letter_queue=sqs.DeadLetterQueue(
+                max_receive_count=3,
+                queue=dlq,
+            )
+        )
 
         #Create the API GW service role with permissions to call SQS
         rest_api_role = iam.Role(
