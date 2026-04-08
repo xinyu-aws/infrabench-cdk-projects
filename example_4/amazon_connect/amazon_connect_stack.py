@@ -164,6 +164,7 @@ class AmazonConnectStack(Stack):
             encryption_key=scheduled_reports_key,
             removal_policy=RemovalPolicy.RETAIN,
             enforce_ssl=True,
+            versioned=True,
             bucket_name="amazon-connect-scheduled-reports-access-logs-bucket"
         )
 
