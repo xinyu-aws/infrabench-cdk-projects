@@ -194,7 +194,7 @@ class BedrockAgentConstruct(Construct):
             handler="action_group.lambda_handler",
             code=lambda_.Code.from_asset(os.path.join(Path(__file__).parent, "assets/lambda/action_group")),
             timeout=Duration.minutes(1),
-            memory_size=1024,
+            memory_size=512,
             environment={},
             role=action_group_role,
             runtime_management_mode=lambda_.RuntimeManagementMode.AUTO,
