@@ -104,5 +104,14 @@ class ApiEventBridgeLambdaStack(Stack):
                              handler=event_producer_lambda,
                              proxy=False
                              )
+
+        # Validate request body on incoming POST requests
+        request_validator = api.add_request_validator(
+            "RequestValidator",
+            validate_request_body=True,
+            validate_request_parameters=False,
+        )
+
         items = api.root.add_resource("items")
-        items.add_method("POST")  # POST /items
+        items.add_method("POST",
+                         request_validator=request_validator)  # POST /items
