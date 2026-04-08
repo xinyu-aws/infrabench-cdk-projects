@@ -100,8 +100,8 @@ class AthenaS3GlueStack(Stack):
                                                           name="all-events-by-userId",
                                                           query_string="SELECT * FROM ("
                                                                        "    SELECT transactionid, userid, username, domain, datetime, action FROM \"log-database\".\"products\" "
-                                                                       "UNION "
-                                                                       "    SELECT transactionid, userid, username, domain, datetime, action FROM \"log-database\".\"users\" "
+                                                                       "UNION ALL "
+                                                                       "    SELECT transactionid, userid, username, domain, datetime, action FROM \"log-database\".\"user\" "
                                                                        ") WHERE \"userid\" = '123'")
 
         # adjusting the resource creation order
