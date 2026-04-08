@@ -138,7 +138,7 @@ class CognitoConstruct(Construct):
             },
             role_mappings={
                 "mapping": cognito.CfnIdentityPoolRoleAttachment.RoleMappingProperty(
-                    type="Token",
+                    type="Rules",
                     ambiguous_role_resolution="AuthenticatedRole",
                     identity_provider="cognito-idp.{}.amazonaws.com/{}:{}".format(
                         region,
