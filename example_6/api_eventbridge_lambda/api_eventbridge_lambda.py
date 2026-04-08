@@ -77,7 +77,7 @@ class ApiEventBridgeLambdaStack(Stack):
             self, 's3_attr',
             policy_name='s3kinesis',
             statements=[iam.PolicyStatement(
-                actions=['s3:*'],
+                actions=['s3:PutObject'],
                 resources=['arn:aws:s3:::' + ingest_bucket.bucket_name + '/*'])],
                 # resources=['*'])],
             roles=[firehose_role],
