@@ -255,7 +255,8 @@ class ApiAuthConstruct(Construct):
             code=lambda_.Code.from_asset("assets/lambda/functions"),
             layers=[self.layers.aws_lambda_powertools_layer, self.layers.requests_auth_layer],
             environment={
-                "STREAM_ARN_SECRET_NAME": self.stream_arn_secrets.secret_name
+                "STREAM_ARN_SECRET_NAME": self.stream_arn_secrets.secret_name,
+                "POWERTOOLS_SERVICE_NAME": "ask-agent-handler",
             },
             timeout=Duration.minutes(1),
             role=ask_agent_handler_role,
