@@ -179,7 +179,7 @@ class ApiAuthConstruct(Construct):
         self.stream_handler = lambda_.Function(
             self, "StreamHandler",
             runtime=lambda_.Runtime.PYTHON_3_13,
-            handler="stream_handler.index.lambda_handler",
+            handler="index.lambda_handler",
             code=lambda_.Code.from_asset("assets/lambda/functions"),
             layers=[self.layers.aws_lambda_powertools_layer, self.layers.requests_auth_layer],
             environment={
