@@ -15,8 +15,8 @@ from constructs import Construct
 
 REMOVAL_POLICY = RemovalPolicy.RETAIN
 TABLE_CONFIG = dict (removal_policy=REMOVAL_POLICY, billing_mode= ddb.BillingMode.PAY_PER_REQUEST)
-AGENT_ID = "YOURAGENTEID"
-AGENT_ALIAS_ID = "TSTALIASID"
+AGENT_ID = None  # Set via cdk.json or --context agent_id=...
+AGENT_ALIAS_ID = None  # Set via cdk.json or --context agent_alias_id=...
 LAMBDA_TIMEOUT = 900
 
 BASE_LAMBDA_CONFIG = dict(
@@ -90,8 +90,10 @@ class EndUserMessagingBedrockStack(Stack):
         
 
         Fn.whatsapp_event_handler.add_environment("TABLE_NAME", Tb.messages.table_name)
-        Fn.whatsapp_event_handler.add_environment("AGENT_ID", AGENT_ID)
-        Fn.whatsapp_event_handler.add_environment("AGENT_ALIAS_ID", AGENT_ALIAS_ID)
+        agent_id = self.node.try_get_context("agent_id") or "YOURAGENTID"
+        agent_alias_id = self.node.try_get_context("agent_alias_id") or "TSTALIASID"
+        Fn.whatsapp_event_handler.add_environment("AGENT_ID", agent_id)
+        Fn.whatsapp_event_handler.add_environment("AGENT_ALIAS_ID", agent_alias_id)
         Fn.whatsapp_event_handler.add_environment("BUCKET_NAME", B.bucket_name)
         Fn.whatsapp_event_handler.add_environment("VOICE_PREFIX", "voice_")
 
