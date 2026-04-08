@@ -153,4 +153,6 @@ class Agent(Construct):
             agent_id=self.cfn_agent.attr_agent_id,
             agent_alias_name=alias_name,
         )
+        self.cfn_alias.apply_removal_policy(RemovalPolicy.DESTROY)
+        self.cfn_alias.node.add_dependency(self.cfn_agent)
         return self.cfn_alias
