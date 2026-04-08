@@ -118,7 +118,7 @@ class EndUserMessagingBedrockStack(Stack):
         )
         Fn.whatsapp_event_handler.add_to_role_policy(
             iam.PolicyStatement(
-                actions=["bedrock:Invoke*"],
+                actions=["bedrock:InvokeModel", "bedrock:InvokeModelWithResponseStream"],
                 resources=[
                     "arn:aws:bedrock:us-west-2::agent*",
                     "arn:aws:bedrock:us-west-2::foundation-model/*",
