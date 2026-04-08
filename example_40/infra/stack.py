@@ -102,6 +102,8 @@ class ApplicationStack(Stack):
             num_cache_nodes=1,
             cache_subnet_group_name=redis_subnet_group.ref,
             vpc_security_group_ids=[redis_sec_group.security_group_id],
+            transit_encryption_enabled=True,
+            at_rest_encryption_enabled=True,
         )  
 
         # Instance Role and SSM Managed Policy
