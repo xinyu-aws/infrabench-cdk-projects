@@ -173,7 +173,7 @@ class EmrPatternStack(Stack):
                     instance_count=2, instance_type="m6g.xlarge", market="ON_DEMAND"
                 ),
                 ec2_key_name="emr_test",
-                ec2_subnet_id=vpc.private_subnets[0].subnet_id,
+                ec2_subnet_id=vpc.public_subnets[0].subnet_id,
                 hadoop_version="Amazon",
                 master_instance_group=emr.CfnCluster.InstanceGroupConfigProperty(
                     instance_count=1, instance_type="m6g.xlarge", market="ON_DEMAND"
