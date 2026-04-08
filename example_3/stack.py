@@ -33,10 +33,10 @@ class ConnectQueues(Construct):
                 action="listQueues",
                 parameters={
                     "InstanceId": "test-instance-id",
-                    "MaxResults": 1
+                    "MaxResults": 100
                 },
                 physical_resource_id=cr.PhysicalResourceId.of("QueueList"),
-                output_paths=["QueueSummaryList"]
+                output_paths=["QueueSummaryList.0"]
             ),
             policy=cr.AwsCustomResourcePolicy.from_statements([
                 iam.PolicyStatement(
