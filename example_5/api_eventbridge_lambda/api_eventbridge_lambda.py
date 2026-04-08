@@ -56,7 +56,7 @@ class ApiEventBridgeLambdaStack(Stack):
 
         event_consumer2_rule = events.Rule(self, 'eventConsumer2LambdaRule',
                                            description='Approved Transactions',
-                                           event_pattern=events.EventPattern(source=['com.mycompany.myapp']
+                                           event_pattern=events.EventPattern(source=['com.mycompany.myApp']
                                                                              ))
         event_consumer2_rule.add_target(targets.LambdaFunction(handler=event_consumer2_lambda))
 
