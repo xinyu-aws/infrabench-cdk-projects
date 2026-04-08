@@ -1,4 +1,5 @@
 from aws_cdk import (
+    Duration,
     Stack,
     RemovalPolicy,
     aws_s3 as s3,
@@ -19,7 +20,20 @@ class AthenaS3GlueStack(Stack):
         logs_bucket = s3.Bucket(self, 'logs-bucket',
                                 bucket_name=f"auditing-logs-{self.account}",
                                 removal_policy=RemovalPolicy.DESTROY,
-                                auto_delete_objects=True
+                                auto_delete_objects=True,
+                                encryption=s3.BucketEncryption.S3_MANAGED,
+                                enforce_ssl=True,
+                                lifecycle_rules=[
+                                    s3.LifecycleRule(
+                                        expiration=Duration.days(90),
+                                        transitions=[
+                                            s3.Transition(
+                                                storage_class=s3.StorageClass.INFREQUENT_ACCESS,
+                                                transition_after=Duration.days(30),
+                                            )
+                                        ],
+                                    )
+                                ],
                                 )
 
         # creating the bucket where the Athena queries output will be placed
