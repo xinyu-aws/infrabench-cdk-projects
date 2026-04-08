@@ -62,6 +62,7 @@ class AthenaS3GlueStack(Stack):
                         name='logs-crawler',
                         database_name=glue_database.database_input.name,
                         role=glue_crawler_role.role_name,
+                        schedule=glue.CfnCrawler.ScheduleProperty(schedule_expression='cron(0 6 * * ? *)'),
                         targets={
                             "s3Targets": [
                                 {"path": f's3://{logs_bucket.bucket_name}/products'},
