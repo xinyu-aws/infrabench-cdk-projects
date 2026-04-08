@@ -60,7 +60,7 @@ class ApplicationStack(Stack):
         redis_sec_group.add_ingress_rule(
             peer=webserver_sec_group,
             description="Allow Redis connection",
-            connection=ec2.Port.tcp(6379),            
+            connection=ec2.Port.tcp(6380),            
         )
 
         # RDS MySQL Database
