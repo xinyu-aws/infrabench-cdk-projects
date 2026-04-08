@@ -90,6 +90,7 @@ class CreateOpensearchRolesStack(Stack):
               },
             },
           ],
+          permissions_boundary=f'arn:aws:iam::{self.account}:policy/DataTeamPermissionsBoundary',
           tags=[
             cdk.CfnTag(
               key='Environment',
