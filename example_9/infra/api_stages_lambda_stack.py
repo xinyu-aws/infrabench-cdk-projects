@@ -49,7 +49,7 @@ class ApiStagesLambdaStack(Stack):
             deployment=prod_deployment,
             stage_name="prod",
             variables={
-                "lambdaAlias": prod_alias.alias_name
+                "lambdaAlias": dev_alias.alias_name
             }
         )
 
