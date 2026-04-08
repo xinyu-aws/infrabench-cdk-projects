@@ -43,7 +43,8 @@ class ConnectQueues(Construct):
                     actions=["connect:ListQueues"],
                     resources=["*"],
                 )
-            ])
+            ]),
+            install_latest_aws_sdk=True
         )
 
         
