@@ -34,6 +34,11 @@ class CognitoConstruct(Construct):
         self.user_pool = cognito.UserPool(
             self,
             "UserPool",
+            mfa=cognito.Mfa.REQUIRED,
+            mfa_second_factor=cognito.MfaSecondFactor(
+                sms=False,
+                otp=True,
+            ),
             password_policy=cognito.PasswordPolicy(
               min_length=8,
               require_lowercase=True,
@@ -44,15 +49,6 @@ class CognitoConstruct(Construct):
         )
         self.user_pool.node.default_child.user_pool_add_ons = cognito.CfnUserPool.UserPoolAddOnsProperty(
             advanced_security_mode="ENFORCED",
-        )
-        NagSuppressions.add_resource_suppressions(
-            construct=self.user_pool,
-            suppressions=[
-                NagPackSuppression(
-                    id="AwsSolutions-COG2",
-                    reason="MFA not required for Cognito during prototype engagement",
-                ),
-            ],
         )
         CfnOutput(
             self,
