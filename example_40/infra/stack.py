@@ -81,7 +81,7 @@ class ApplicationStack(Stack):
             iam_authentication=True,
             security_groups=[db_sec_group],
             storage_encrypted=True,
-            vpc_subnets=ec2.SubnetSelection(subnet_type=ec2.SubnetType.PRIVATE_WITH_EGRESS)
+            vpc_subnets=ec2.SubnetSelection(subnet_type=ec2.SubnetType.PUBLIC)
         )
 
         private_subnets_ids = [ps.subnet_id for ps in vpc.private_subnets]
